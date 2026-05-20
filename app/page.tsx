@@ -2,7 +2,7 @@
 
 export default function Gage() {
   return (
-    <div>Zoirjon</div>
+    <div>Avezov</div>
   )
 }
 
