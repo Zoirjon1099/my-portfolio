@@ -2,7 +2,7 @@
 
 export default function Gage() {
   return (
-    <div>page</div>
+    <div>Zoirjon</div>
   )
 }
 
